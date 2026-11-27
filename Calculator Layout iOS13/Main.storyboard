@@ -18,13 +18,26 @@
                             <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="1" translatesAutoresizingMaskIntoConstraints="NO" id="qaF-qH-1vz">
                                 <rect key="frame" x="0.0" y="0.0" width="414" height="862"/>
                                 <subviews>
-                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=" 0  " textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gC2-i9-XzD">
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jAg-Pd-ggu">
                                         <rect key="frame" x="0.0" y="0.0" width="414" height="143"/>
-                                        <edgeInsets key="layoutMargins" top="8" left="8" bottom="8" right="20"/>
-                                        <fontDescription key="fontDescription" type="system" weight="thin" pointSize="50"/>
-                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                                        <nil key="highlightedColor"/>
-                                    </label>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text=" 0  " textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gC2-i9-XzD" userLabel="Display">
+                                                <rect key="frame" x="20" y="20" width="374" height="123"/>
+                                                <edgeInsets key="layoutMargins" top="8" left="8" bottom="8" right="20"/>
+                                                <fontDescription key="fontDescription" type="system" weight="thin" pointSize="50"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="gC2-i9-XzD" secondAttribute="trailing" constant="20" id="D1h-bs-mjH"/>
+                                            <constraint firstItem="gC2-i9-XzD" firstAttribute="top" secondItem="jAg-Pd-ggu" secondAttribute="top" constant="20" id="Gxv-B2-4u7"/>
+                                            <constraint firstItem="gC2-i9-XzD" firstAttribute="leading" secondItem="jAg-Pd-ggu" secondAttribute="leading" constant="20" id="HXE-sU-QYv"/>
+                                            <constraint firstAttribute="bottom" secondItem="gC2-i9-XzD" secondAttribute="bottom" id="qus-Vt-SaR"/>
+                                            <constraint firstItem="gC2-i9-XzD" firstAttribute="leading" secondItem="jAg-Pd-ggu" secondAttribute="leading" constant="20" id="sOF-Cu-nhi"/>
+                                        </constraints>
+                                    </view>
                                     <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="1" translatesAutoresizingMaskIntoConstraints="NO" id="NOO-e2-LR9" userLabel="First Row">
                                         <rect key="frame" x="0.0" y="144" width="414" height="142.5"/>
                                         <subviews>
@@ -210,10 +223,7 @@
                                 </subviews>
                                 <constraints>
                                     <constraint firstItem="58v-Eg-TG2" firstAttribute="leading" secondItem="qaF-qH-1vz" secondAttribute="leading" id="4N7-eO-1Gv"/>
-                                    <constraint firstItem="gC2-i9-XzD" firstAttribute="top" secondItem="qaF-qH-1vz" secondAttribute="top" id="4q8-qc-SJ4"/>
                                     <constraint firstItem="rdt-xn-ChW" firstAttribute="leading" secondItem="qaF-qH-1vz" secondAttribute="leading" id="Igk-hE-KrX"/>
-                                    <constraint firstAttribute="trailing" secondItem="gC2-i9-XzD" secondAttribute="trailing" id="MDX-RZ-HaM"/>
-                                    <constraint firstItem="gC2-i9-XzD" firstAttribute="leading" secondItem="qaF-qH-1vz" secondAttribute="leading" id="Nwd-5b-ifB"/>
                                     <constraint firstItem="mld-US-pWJ" firstAttribute="leading" secondItem="qaF-qH-1vz" secondAttribute="leading" id="QEU-7D-g4u"/>
                                     <constraint firstAttribute="trailing" secondItem="oi2-iV-YS3" secondAttribute="trailing" id="VMO-dl-V7a"/>
                                     <constraint firstAttribute="trailing" secondItem="NOO-e2-LR9" secondAttribute="trailing" id="Vqs-eW-i5v"/>
